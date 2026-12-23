@@ -24,6 +24,10 @@ Copy to `~/.claude/skills/mentioned-not-cited/`. Needs `uv`. No other dependenci
 
 Sample-based. Bot user agents were checked on 2026-11-26 against the vendor pages listed in `references/ai-bots.json`.
 
+## Who made this
+
+Built by [Umer Daraz Khan](https://umerdarazkha-debug.github.io/), an SEO and AI search consultant. If you'd like me to check how ChatGPT, Gemini, Perplexity and Google AI Overviews describe your business, see the [AI Search Visibility Audit](https://umerdarazkha-debug.github.io/#audit).
+
 ## License
 
 MIT
